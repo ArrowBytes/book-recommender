@@ -1,0 +1,16 @@
+pandas
+numpy
+python-dotenv
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-chroma
+gradio
+# notebooks only
+transformers
+torch
+tqdm
+seaborn
+matplotlib
+kagglehub
+jupyter
